@@ -652,14 +652,14 @@
             <div class="shows-list">
                                 
              
-                <div class="show-item">
+                <div class="show-item" data-date="2027-01-22">
                     <div class="show-date">Freitag, 22. Januar 2027, 20:00 Uhr</div>
                     <div class="show-venue">5. Rockabilly-Night</div>
                     <div class="show-location">Kunstwerk Turbinenhaus, Naumburg (Einlass 19:00 Uhr)</div>
                     <a class="show-link" href="https://shop.turbinenhaus.info/de/tickets/317">Tickets sichern</a>
                 </div>
 
-                <div class="show-item">
+                <div class="show-item" data-date="2027-06-19">
                     <div class="show-date">Samstag, 19. Juni 2027</div>
                     <div class="show-venue">Stadtfest Döbeln</div>
                     <div class="show-location">Döbeln</div>
@@ -717,6 +717,30 @@
     </footer>
 
     <script>
+        // Vergangene Shows entfernen (Datum steht in data-date, Format JJJJ-MM-TT)
+        const today = new Date();
+
+        document.querySelectorAll('.show-item').forEach(item => {
+            const gig = new Date(item.dataset.date);
+            gig.setDate(gig.getDate() + 1);
+
+            if (today > gig) {
+                item.remove();
+            }
+        });
+
+        // Keine Show mehr uebrig? Dann Hinweis anzeigen
+        const uebrig = document.querySelectorAll('.show-item').length;
+
+        if (uebrig === 0) {
+            document.querySelector('.shows-list').innerHTML = `
+                <div class="show-item">
+                    <div class="show-date">Neue Termine folgen</div>
+                    <div class="show-venue">Ihr wollt uns live erleben? Bucht uns für euer Event!</div>
+                    <a class="show-link" href="#contact">Zum Booking</a>
+                </div>`;
+        }
+
         // Smooth scrolling for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
