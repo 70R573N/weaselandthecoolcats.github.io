@@ -5,7 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Weasel & the Cool Cats - Rockabilly Band</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Creepster&family=Fredoka+One:wght@400&family=Righteous&family=Bungee+Shade&family=Nosifer&family=Butcherman&family=Kalam:wght@700&display=swap');
+        /* Schriften lokal, keine Verbindung zu Google */
+        @font-face {
+            font-family: 'Righteous';
+            src: url('fonts/righteous-latin-400-normal.woff2') format('woff2');
+            font-weight: 400;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'Kalam';
+            src: url('fonts/kalam-latin-700-normal.woff2') format('woff2');
+            font-weight: 700;
+            font-display: swap;
+        }
         
         * {
             margin: 0;
@@ -640,11 +652,17 @@
             <div class="shows-list">
                                 
              
-            <!-- Platzhalter: loeschen, sobald neue Termine feststehen -->
                 <div class="show-item">
-                    <div class="show-date">Neue Termine folgen</div>
-                    <div class="show-venue">Ihr wollt uns live erleben? Bucht uns für euer Event!</div>
-                    <a class="show-link" href="#contact">Zum Booking</a>
+                    <div class="show-date">Freitag, 22. Januar 2027, 20:00 Uhr</div>
+                    <div class="show-venue">5. Rockabilly-Night</div>
+                    <div class="show-location">Kunstwerk Turbinenhaus, Naumburg (Einlass 19:00 Uhr)</div>
+                    <a class="show-link" href="https://shop.turbinenhaus.info/de/tickets/317">Tickets sichern</a>
+                </div>
+
+                <div class="show-item">
+                    <div class="show-date">Samstag, 19. Juni 2027</div>
+                    <div class="show-venue">Stadtfest Döbeln</div>
+                    <div class="show-location">Döbeln</div>
                 </div>
 
             <!-- alter Container mit Flyer und Link 
