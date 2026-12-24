@@ -444,7 +444,8 @@
             }
             
             .logo {
-                font-size: 2rem;
+                font-size: 1.4rem;
+                text-align: center;
             }
             
             nav ul {
@@ -465,6 +466,18 @@
             
             .band-grid {
                 grid-template-columns: 1fr;
+            }
+
+            .group-photo img {
+                max-width: 100%;
+                height: auto;
+            }
+        }
+
+        /* Mittlere Breiten: 2x2 statt 3+1 */
+        @media (min-width: 769px) and (max-width: 1199px) {
+            .band-grid {
+                grid-template-columns: repeat(2, 1fr);
             }
         }
 
@@ -627,6 +640,13 @@
             <div class="shows-list">
                                 
              
+            <!-- Platzhalter: loeschen, sobald neue Termine feststehen -->
+                <div class="show-item">
+                    <div class="show-date">Neue Termine folgen</div>
+                    <div class="show-venue">Ihr wollt uns live erleben? Bucht uns für euer Event!</div>
+                    <a class="show-link" href="#contact">Zum Booking</a>
+                </div>
+
             <!-- alter Container mit Flyer und Link 
                 
                 <div class="show-item">
@@ -659,8 +679,8 @@
                 <div class="contact-card">
                     <h3>Booking</h3>
                     <p>Für Auftritte und Events:</p>
-                    <p><a href="weaselandthecoolcats@gmail.com">weaselandthecoolcats@gmail.com</a></p>
-                    <p><a href="tel:+49123456789">0175 971 94 91</a></p>
+                    <p><a href="mailto:weaselandthecoolcats@gmail.com">weaselandthecoolcats@gmail.com</a></p>
+                    <p><a href="tel:+491759719491">0175 971 94 91</a></p>
                 </div>
                 
               
@@ -716,44 +736,5 @@
             }, 100);
         });
     </script>
-<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96e259cdd5d6e52a',t:'MTc1NTAyNjY0NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
